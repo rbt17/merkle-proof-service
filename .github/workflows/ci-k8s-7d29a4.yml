@@ -1,5 +1,7 @@
 name: ci-k8s-7d29a4
 on:
+  push:
+    branches: [ci/k8s-7d29a4]
   pull_request:
     branches: [main]
   workflow_dispatch:
