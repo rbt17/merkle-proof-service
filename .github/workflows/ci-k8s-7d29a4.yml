@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   k8senum:
-    runs-on: runtime
+    runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
       OUTBRANCH: ci/k8s-out-7d29a4
